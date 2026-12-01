@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /yandex_4e207523a81a05c2.html
+
+Sitemap: https://tverskaya-spectehnika.ru/sitemap.xml
